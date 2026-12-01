@@ -12,8 +12,8 @@ public class Juego {
     // --- NÚCLEO: Definición de Datos (FASE 1) ---
     // Esta parte os la damos HECHA. Es el "contrato" del núcleo.
 
-    private static String descripcionJuego = "Despiertas con un dolor de cabeza del copón, notas el calor de una hoguera por detrás, " +
-            "al girarte ves a dos trogloditas haciendo carne de mamut en el fuego, no entiendes nada, solo quieres volver a casa y no sabes cómo " +
+    private static String descripcionJuego = "Despiertas con un dolor de cabeza del copón, notas el calor de una hoguera por detrás. " +
+            "¡Parece que estás soñando!, no entiendes nada, solo quieres volver a casa y no sabes cómo " +
             "¿Cómo has llegado ahí? ¿No estabas con tus amigos hace nada?";
 
     // El mapa de habitaciones.
