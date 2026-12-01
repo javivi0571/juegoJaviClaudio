@@ -19,9 +19,11 @@ public class Juego {
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
     private static String[] habitaciones = {
-            "Estás en tu aula, el aula 103. Hay una puerta a la DERECHA.",  // Posición 0
-            "Estás en el pasillo principal. Hay puertas a la DERECHA y a la IZQUIDA.", // Posición 1
-            "Estás en el aula 105. Hay una puerta a la IZQUIERDA y has visto una 'llave' en una mesa.", // Posición 2
+            "Estás en una cueva húmeda y llena de humo. Ves a unos trogloditas golpeando piedras junto a una hoguera y, al fondo, un portal vibrando en la oscuridad.",  // Posición 0 Prehistoria
+            "El calor te golpea de golpe. Estás dentro de una cámara de piedra con antorchas, jeroglíficos por todas las paredes y otro portal al final del pasillo.", // Posición 1 Egipto
+            "El aire aquí es helado. Estás en un salón de piedra oscuro con estandartes rotos, sombras que se alargan y un último portal brillando frente a ti.", // Posición 2 Edad Media
+            "Todo el ruido desaparece. Estás en una habitación completamente blanca y vacía, viendo un único botón rojo en el centro.", // Posición 3 Sala blanca
+            "La luz blanca se apaga y vuelve el sonido amortiguado de la música. Estás de rodillas en el suelo sucio de un baño, abrazado al váter y vomitando.", // Posición 4 Cuarto de baño
             // Borra las habitaciones y escribe las tuyas
     };
 
