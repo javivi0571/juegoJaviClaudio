@@ -30,9 +30,11 @@ public class Juego {
     // Los objetos que hay en cada habitación.
     // TODO: (Skin) Rellenad esto con vuestros objetos
     private static String[][] objetosMapa = {
-            {null, null},           // Objetos en Habitación 0
-            {null, null},           // Objetos en Habitación 1
-            {"llave", "nota"},      // Objetos en Habitación 2
+            {"trozo de carne cruda", "piedra de sílex" , "palo grueso"},           // Objetos en Habitación 0 Prehistoria
+            {"papiro desgastado", "escarabajo dorado", "cántaro con agua"},           // Objetos en Habitación 1 Egipto
+            {"capa de lana gruesa", "llave de hierro oxidada", "cáliz de plata"},      // Objetos en Habitación 2 Edad Media
+            {"espejo de mano", "vaso de plástico", "pulsera de fiesta"},      // Objetos en Habitación 3 Sala blanca
+            {"botella de agua", "toalla húmeda", "móvil vibrando"},      // Objetos en Habitación 4 Cuarto de baño
     };
 
     // El inventario del jugador. Tamaño fijo.
